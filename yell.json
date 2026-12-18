@@ -14,6 +14,15 @@
         "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY01-001_C.png",
         "expansion_id": "hBP01",
         "expansion_name": "ブースターパック「ブルーミングレディアンス」"
+      },
+      {
+        "web_id": "2670",
+        "card_number": "hY01-001",
+        "rarity": "S",
+        "illustrator": "はずき",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hY01-001_S.png",
+        "expansion_id": "hEB01",
+        "expansion_name": "エクストラブースター サマー・ホログラム"
       }
     ]
   },
@@ -32,6 +41,15 @@
         "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY02-001_C.png",
         "expansion_id": "hBP01",
         "expansion_name": "ブースターパック「ブルーミングレディアンス」"
+      },
+      {
+        "web_id": "2671",
+        "card_number": "hY02-001",
+        "rarity": "S",
+        "illustrator": "はずき",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hY02-001_S.png",
+        "expansion_id": "hEB01",
+        "expansion_name": "エクストラブースター サマー・ホログラム"
       }
     ]
   },
@@ -50,6 +68,15 @@
         "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY03-001_C.png",
         "expansion_id": "hBP01",
         "expansion_name": "ブースターパック「ブルーミングレディアンス」"
+      },
+      {
+        "web_id": "2672",
+        "card_number": "hY03-001",
+        "rarity": "S",
+        "illustrator": "はずき",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hY03-001_S.png",
+        "expansion_id": "hEB01",
+        "expansion_name": "エクストラブースター サマー・ホログラム"
       }
     ]
   },
@@ -68,6 +95,15 @@
         "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY04-001_C.png",
         "expansion_id": "hBP01",
         "expansion_name": "ブースターパック「ブルーミングレディアンス」"
+      },
+      {
+        "web_id": "2673",
+        "card_number": "hY04-001",
+        "rarity": "S",
+        "illustrator": "はずき",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hY04-001_S.png",
+        "expansion_id": "hEB01",
+        "expansion_name": "エクストラブースター サマー・ホログラム"
       }
     ]
   },
@@ -176,6 +212,15 @@
         "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY05-001_C.png",
         "expansion_id": "hBP02",
         "expansion_name": "ブースターパック「クインテットスペクトラム」"
+      },
+      {
+        "web_id": "2674",
+        "card_number": "hY05-001",
+        "rarity": "S",
+        "illustrator": "はずき",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hY05-001_S.png",
+        "expansion_id": "hEB01",
+        "expansion_name": "エクストラブースター サマー・ホログラム"
       }
     ]
   },
@@ -302,6 +347,15 @@
         "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hY06-001_C.png",
         "expansion_id": "hBP03",
         "expansion_name": "ブースターパック「エリートスパーク」"
+      },
+      {
+        "web_id": "2675",
+        "card_number": "hY06-001",
+        "rarity": "S",
+        "illustrator": "はずき",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hY06-001_S.png",
+        "expansion_id": "hEB01",
+        "expansion_name": "エクストラブースター サマー・ホログラム"
       }
     ]
   },
@@ -842,6 +896,888 @@
         "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hY06-010_SY.png",
         "expansion_id": "hBP08",
         "expansion_name": "ブースターパック バウンサーバウンド"
+      }
+    ]
+  },
+  {
+    "card_number": "hY01-015",
+    "name": "白エール",
+    "color": "白",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "2971",
+        "card_number": "hY01-015",
+        "rarity": "SY",
+        "illustrator": "くるみつ",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hY01-015_SY.png",
+        "expansion_id": "hBP09",
+        "expansion_name": "ブースターパック「ボリュームヴォルテックス」"
+      }
+    ]
+  },
+  {
+    "card_number": "hY02-013",
+    "name": "緑エール",
+    "color": "緑",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "2972",
+        "card_number": "hY02-013",
+        "rarity": "SY",
+        "illustrator": "くるみつ",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hY02-013_SY.png",
+        "expansion_id": "hBP09",
+        "expansion_name": "ブースターパック「ボリュームヴォルテックス」"
+      }
+    ]
+  },
+  {
+    "card_number": "hY03-017",
+    "name": "赤エール",
+    "color": "赤",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "2973",
+        "card_number": "hY03-017",
+        "rarity": "SY",
+        "illustrator": "くるみつ",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hY03-017_SY.png",
+        "expansion_id": "hBP09",
+        "expansion_name": "ブースターパック「ボリュームヴォルテックス」"
+      }
+    ]
+  },
+  {
+    "card_number": "hY04-014",
+    "name": "青エール",
+    "color": "青",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "2974",
+        "card_number": "hY04-014",
+        "rarity": "SY",
+        "illustrator": "くるみつ",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hY04-014_SY.png",
+        "expansion_id": "hBP09",
+        "expansion_name": "ブースターパック「ボリュームヴォルテックス」"
+      }
+    ]
+  },
+  {
+    "card_number": "hY05-012",
+    "name": "紫エール",
+    "color": "紫",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "2975",
+        "card_number": "hY05-012",
+        "rarity": "SY",
+        "illustrator": "くるみつ",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hY05-012_SY.png",
+        "expansion_id": "hBP09",
+        "expansion_name": "ブースターパック「ボリュームヴォルテックス」"
+      }
+    ]
+  },
+  {
+    "card_number": "hY06-012",
+    "name": "黄エール",
+    "color": "黄",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "2976",
+        "card_number": "hY06-012",
+        "rarity": "SY",
+        "illustrator": "くるみつ",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hY06-012_SY.png",
+        "expansion_id": "hBP09",
+        "expansion_name": "ブースターパック「ボリュームヴォルテックス」"
+      }
+    ]
+  },
+  {
+    "card_number": "hY01-016",
+    "name": "白エール",
+    "color": "白",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3325",
+        "card_number": "hY01-016",
+        "rarity": "SY",
+        "illustrator": "ごとー",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hY01-016_SY.png",
+        "expansion_id": "hBP10",
+        "expansion_name": "ブースターパック グローリー・エコー"
+      }
+    ]
+  },
+  {
+    "card_number": "hY02-014",
+    "name": "緑エール",
+    "color": "緑",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3326",
+        "card_number": "hY02-014",
+        "rarity": "SY",
+        "illustrator": "ごとー",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hY02-014_SY.png",
+        "expansion_id": "hBP10",
+        "expansion_name": "ブースターパック グローリー・エコー"
+      }
+    ]
+  },
+  {
+    "card_number": "hY03-019",
+    "name": "赤エール",
+    "color": "赤",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3327",
+        "card_number": "hY03-019",
+        "rarity": "SY",
+        "illustrator": "ごとー",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hY03-019_SY.png",
+        "expansion_id": "hBP10",
+        "expansion_name": "ブースターパック グローリー・エコー"
+      }
+    ]
+  },
+  {
+    "card_number": "hY04-016",
+    "name": "青エール",
+    "color": "青",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3328",
+        "card_number": "hY04-016",
+        "rarity": "SY",
+        "illustrator": "ごとー",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hY04-016_SY.png",
+        "expansion_id": "hBP10",
+        "expansion_name": "ブースターパック グローリー・エコー"
+      }
+    ]
+  },
+  {
+    "card_number": "hY05-013",
+    "name": "紫エール",
+    "color": "紫",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3329",
+        "card_number": "hY05-013",
+        "rarity": "SY",
+        "illustrator": "ごとー",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hY05-013_SY.png",
+        "expansion_id": "hBP10",
+        "expansion_name": "ブースターパック グローリー・エコー"
+      }
+    ]
+  },
+  {
+    "card_number": "hY06-013",
+    "name": "黄エール",
+    "color": "黄",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3330",
+        "card_number": "hY06-013",
+        "rarity": "SY",
+        "illustrator": "ごとー",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hY06-013_SY.png",
+        "expansion_id": "hBP10",
+        "expansion_name": "ブースターパック グローリー・エコー"
+      }
+    ]
+  },
+  {
+    "card_number": "hY01-014",
+    "name": "白エール",
+    "color": "白",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "2676",
+        "card_number": "hY01-014",
+        "rarity": "SY",
+        "illustrator": "ごとー",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hY01-014_SY.png",
+        "expansion_id": "hEB01",
+        "expansion_name": "エクストラブースター サマー・ホログラム"
+      }
+    ]
+  },
+  {
+    "card_number": "hY02-012",
+    "name": "緑エール",
+    "color": "緑",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "2677",
+        "card_number": "hY02-012",
+        "rarity": "SY",
+        "illustrator": "ごとー",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hY02-012_SY.png",
+        "expansion_id": "hEB01",
+        "expansion_name": "エクストラブースター サマー・ホログラム"
+      }
+    ]
+  },
+  {
+    "card_number": "hY03-016",
+    "name": "赤エール",
+    "color": "赤",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "2678",
+        "card_number": "hY03-016",
+        "rarity": "SY",
+        "illustrator": "ごとー",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hY03-016_SY.png",
+        "expansion_id": "hEB01",
+        "expansion_name": "エクストラブースター サマー・ホログラム"
+      }
+    ]
+  },
+  {
+    "card_number": "hY04-013",
+    "name": "青エール",
+    "color": "青",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "2679",
+        "card_number": "hY04-013",
+        "rarity": "SY",
+        "illustrator": "ごとー",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hY04-013_SY.png",
+        "expansion_id": "hEB01",
+        "expansion_name": "エクストラブースター サマー・ホログラム"
+      }
+    ]
+  },
+  {
+    "card_number": "hY05-011",
+    "name": "紫エール",
+    "color": "紫",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "2680",
+        "card_number": "hY05-011",
+        "rarity": "SY",
+        "illustrator": "ごとー",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hY05-011_SY.png",
+        "expansion_id": "hEB01",
+        "expansion_name": "エクストラブースター サマー・ホログラム"
+      }
+    ]
+  },
+  {
+    "card_number": "hY06-011",
+    "name": "黄エール",
+    "color": "黄",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "2681",
+        "card_number": "hY06-011",
+        "rarity": "SY",
+        "illustrator": "ごとー",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hEB01/hY06-011_SY.png",
+        "expansion_id": "hEB01",
+        "expansion_name": "エクストラブースター サマー・ホログラム"
+      }
+    ]
+  },
+  {
+    "card_number": "hY01-002",
+    "name": "白エール",
+    "color": "白",
+    "tags": "",
+    "ability_text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。 ■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "variations": [
+      {
+        "web_id": "196",
+        "card_number": "hY01-002",
+        "rarity": "P",
+        "illustrator": "餡こたく",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY01-002_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY01-005",
+    "name": "白エール",
+    "color": "白",
+    "tags": "",
+    "ability_text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。 ■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "variations": [
+      {
+        "web_id": "805",
+        "card_number": "hY01-005",
+        "rarity": "P",
+        "illustrator": "しろみにみ",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY01-005_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY01-009",
+    "name": "白エール",
+    "color": "白",
+    "tags": "",
+    "ability_text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。 ■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "variations": [
+      {
+        "web_id": "1128",
+        "card_number": "hY01-009",
+        "rarity": "P",
+        "illustrator": "",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY01-009_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY01-018",
+    "name": "白エール",
+    "color": "白",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3192",
+        "card_number": "hY01-018",
+        "rarity": "P",
+        "illustrator": "二十日／HATSUKA",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY01-018_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY01-019",
+    "name": "白エール",
+    "color": "白",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3193",
+        "card_number": "hY01-019",
+        "rarity": "P",
+        "illustrator": "めめんち",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY01-019_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY01-020",
+    "name": "白エール",
+    "color": "白",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3194",
+        "card_number": "hY01-020",
+        "rarity": "P",
+        "illustrator": "二十日／HATSUKA",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY01-020_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY01-021",
+    "name": "白エール",
+    "color": "白",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3195",
+        "card_number": "hY01-021",
+        "rarity": "P",
+        "illustrator": "二十日／HATSUKA",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY01-021_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY02-004",
+    "name": "緑エール",
+    "color": "緑",
+    "tags": "",
+    "ability_text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。 ■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "variations": [
+      {
+        "web_id": "806",
+        "card_number": "hY02-004",
+        "rarity": "P",
+        "illustrator": "しろみにみ",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY02-004_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY02-007",
+    "name": "緑エール",
+    "color": "緑",
+    "tags": "",
+    "ability_text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。 ■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "variations": [
+      {
+        "web_id": "1129",
+        "card_number": "hY02-007",
+        "rarity": "P",
+        "illustrator": "",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY02-007_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY03-005",
+    "name": "赤エール",
+    "color": "赤",
+    "tags": "",
+    "ability_text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。 ■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "variations": [
+      {
+        "web_id": "837",
+        "card_number": "hY03-005",
+        "rarity": "P",
+        "illustrator": "",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY03-005_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY03-006",
+    "name": "赤エール",
+    "color": "赤",
+    "tags": "",
+    "ability_text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。 ■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "variations": [
+      {
+        "web_id": "838",
+        "card_number": "hY03-006",
+        "rarity": "P",
+        "illustrator": "",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY03-006_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY03-007",
+    "name": "赤エール",
+    "color": "赤",
+    "tags": "",
+    "ability_text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。 ■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "variations": [
+      {
+        "web_id": "839",
+        "card_number": "hY03-007",
+        "rarity": "P",
+        "illustrator": "",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY03-007_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY03-008",
+    "name": "赤エール",
+    "color": "赤",
+    "tags": "",
+    "ability_text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。 ■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "variations": [
+      {
+        "web_id": "840",
+        "card_number": "hY03-008",
+        "rarity": "P",
+        "illustrator": "",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY03-008_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY03-011",
+    "name": "赤エール",
+    "color": "赤",
+    "tags": "",
+    "ability_text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。 ■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "variations": [
+      {
+        "web_id": "1130",
+        "card_number": "hY03-011",
+        "rarity": "P",
+        "illustrator": "",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY03-011_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY03-012",
+    "name": "赤エール",
+    "color": "赤",
+    "tags": "",
+    "ability_text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。 ■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "variations": [
+      {
+        "web_id": "1131",
+        "card_number": "hY03-012",
+        "rarity": "P",
+        "illustrator": "",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY03-012_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY03-018",
+    "name": "赤エール",
+    "color": "赤",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "2684",
+        "card_number": "hY03-018",
+        "rarity": "P",
+        "illustrator": "瀬戸",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY03-018_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY03-021",
+    "name": "赤エール",
+    "color": "赤",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3196",
+        "card_number": "hY03-021",
+        "rarity": "P",
+        "illustrator": "めめんち",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY03-021_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY03-022",
+    "name": "赤エール",
+    "color": "赤",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3197",
+        "card_number": "hY03-022",
+        "rarity": "P",
+        "illustrator": "めめんち",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY03-022_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY04-004",
+    "name": "青エール",
+    "color": "青",
+    "tags": "",
+    "ability_text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。 ■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "variations": [
+      {
+        "web_id": "807",
+        "card_number": "hY04-004",
+        "rarity": "P",
+        "illustrator": "しろみにみ",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY04-004_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY04-009",
+    "name": "青エール",
+    "color": "青",
+    "tags": "",
+    "ability_text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。 ■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "variations": [
+      {
+        "web_id": "1132",
+        "card_number": "hY04-009",
+        "rarity": "P",
+        "illustrator": "",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY04-009_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY04-015",
+    "name": "青エール",
+    "color": "青",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "2685",
+        "card_number": "hY04-015",
+        "rarity": "P",
+        "illustrator": "瀬戸",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY04-015_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY04-018",
+    "name": "青エール",
+    "color": "青",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3198",
+        "card_number": "hY04-018",
+        "rarity": "P",
+        "illustrator": "HASU",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY04-018_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY04-019",
+    "name": "青エール",
+    "color": "青",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3199",
+        "card_number": "hY04-019",
+        "rarity": "P",
+        "illustrator": "二十日／HATSUKA",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY04-019_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY04-020",
+    "name": "青エール",
+    "color": "青",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3200",
+        "card_number": "hY04-020",
+        "rarity": "P",
+        "illustrator": "めめんち",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY04-020_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY05-007",
+    "name": "紫エール",
+    "color": "紫",
+    "tags": "",
+    "ability_text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。 ■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "variations": [
+      {
+        "web_id": "1133",
+        "card_number": "hY05-007",
+        "rarity": "P",
+        "illustrator": "",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY05-007_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY05-015",
+    "name": "紫エール",
+    "color": "紫",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3201",
+        "card_number": "hY05-015",
+        "rarity": "P",
+        "illustrator": "kappe(ひらやま)",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY05-015_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY06-003",
+    "name": "黄エール",
+    "color": "黄",
+    "tags": "",
+    "ability_text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。 ■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "variations": [
+      {
+        "web_id": "808",
+        "card_number": "hY06-003",
+        "rarity": "P",
+        "illustrator": "しろみにみ",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY06-003_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY06-006",
+    "name": "黄エール",
+    "color": "黄",
+    "tags": "",
+    "ability_text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。 ■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "variations": [
+      {
+        "web_id": "1134",
+        "card_number": "hY06-006",
+        "rarity": "P",
+        "illustrator": "",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY06-006_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY06-015",
+    "name": "黄エール",
+    "color": "黄",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3202",
+        "card_number": "hY06-015",
+        "rarity": "P",
+        "illustrator": "HASU",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY06-015_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY06-016",
+    "name": "黄エール",
+    "color": "黄",
+    "tags": "",
+    "ability_text": "",
+    "variations": [
+      {
+        "web_id": "3203",
+        "card_number": "hY06-016",
+        "rarity": "P",
+        "illustrator": "kappe(ひらやま)",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hPR/hY06-016_P.png",
+        "expansion_id": "hPR",
+        "expansion_name": "PRカード"
+      }
+    ]
+  },
+  {
+    "card_number": "hY04-007",
+    "name": "青エール",
+    "color": "青",
+    "tags": "",
+    "ability_text": "■ホロメンがステージから離れる時、そのホロメンのエールすべてをアーカイブする。 ■ホロメンがバトンタッチする時、そのホロメンのエールを指定された枚数アーカイブする。",
+    "variations": [
+      {
+        "web_id": "1165",
+        "card_number": "hY04-007",
+        "rarity": "S",
+        "illustrator": "ソじま/株式会社アイエヌオー",
+        "img_url": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD2025summer/hY04-007_S.png",
+        "expansion_id": "hSD2025summer",
+        "expansion_name": "【イベント物販限定商品】スタートデッキセット-2025 ホロナツパラダイスver."
       }
     ]
   }
